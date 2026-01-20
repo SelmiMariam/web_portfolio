@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Quizz Web</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>Quizz Développement Web</h1>
+</header>
+
+<main>
+<form id="quizForm">
+
+    <fieldset>
+        <legend>1. Que signifie HTML ?</legend>
+        <label><input type="radio" name="q1" value="0"> Hyper Tool Markup Language</label>
+        <label><input type="radio" name="q1" value="1"> Hyper Text Markup Language</label>
+    </fieldset>
+
+    <fieldset>
+        <legend>2. CSS sert à :</legend>
+        <label><input type="radio" name="q2" value="1"> Styliser les pages</label>
+        <label><input type="radio" name="q2" value="0"> Créer la base de données</label>
+    </fieldset>
+
+    <!-- Tu ajoutes jusqu’à 10–15 questions -->
+
+    <button type="button" onclick="corriger()">Valider</button>
+</form>
+
+<section id="resultat"></section>
+
+</main>
+
+<script src="js/quiz.js"></script>
+</body>
+</html>
